@@ -1,0 +1,402 @@
+{
+  "extensionName": {
+    "message": "Менеджер загрузок Crazy Diamond"
+  },
+  "extensionDescription": {
+    "message": "Передаёт скачивания, видео и ссылки менеджеру загрузок Crazy Diamond."
+  },
+  "extensionOptions": {
+    "message": "Crazy Diamond — параметры расширения"
+  },
+  "downloadManager": {
+    "message": "Менеджер загрузок"
+  },
+  "connected": {
+    "message": "Подключено"
+  },
+  "checking": {
+    "message": "Проверка…"
+  },
+  "notConnected": {
+    "message": "Не подключено"
+  },
+  "integrationMissing": {
+    "message": "Интеграция с браузером не установлена"
+  },
+  "prismUnreachable": {
+    "message": "Crazy Diamond не запущен"
+  },
+  "repairHint": {
+    "message": "Откройте Crazy Diamond › «Настройки» › «Браузер» и нажмите «Подключить браузеры»."
+  },
+  "startOrRepairHint": {
+    "message": "Запустите его, чтобы передавать скачивания. Пока он закрыт, файлы скачивает браузер."
+  },
+  "details": {
+    "message": "Подробности: $value1$",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      }
+    }
+  },
+  "startPrism": {
+    "message": "Запустить Crazy Diamond"
+  },
+  "retry": {
+    "message": "Повторить"
+  },
+  "captureDownloads": {
+    "message": "Перехватывать скачивания"
+  },
+  "disabledInSettings": {
+    "message": "Отключено в настройках"
+  },
+  "capturePaused": {
+    "message": "Приостановлено — файлы скачивает сам браузер"
+  },
+  "matchingOpenInPrism": {
+    "message": "Подходящие файлы открываются в Crazy Diamond"
+  },
+  "pauseCapture": {
+    "message": "Приостановить перехват"
+  },
+  "mediaOnPage": {
+    "message": "Медиа на этой странице"
+  },
+  "download": {
+    "message": "Скачать"
+  },
+  "noMedia": {
+    "message": "Медиа пока не найдено"
+  },
+  "playMediaHint": {
+    "message": "Запустите видео или звук на странице — они появятся здесь."
+  },
+  "allLinks": {
+    "message": "Все ссылки"
+  },
+  "allImages": {
+    "message": "Все изображения"
+  },
+  "allVideos": {
+    "message": "Все видео"
+  },
+  "openPrism": {
+    "message": "Открыть Crazy Diamond"
+  },
+  "options": {
+    "message": "Параметры"
+  },
+  "sentToPrism": {
+    "message": "Отправлено в Crazy Diamond"
+  },
+  "sentOne": {
+    "message": "В Crazy Diamond отправлен 1 элемент"
+  },
+  "sentMany": {
+    "message": "В Crazy Diamond отправлено элементов: $value1$",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingFound": {
+    "message": "На этой странице ничего не найдено"
+  },
+  "somethingWentWrong": {
+    "message": "Что-то пошло не так"
+  },
+  "extensionRestarting": {
+    "message": "Расширение Crazy Diamond перезапускается — попробуйте ещё раз"
+  },
+  "browserIntegration": {
+    "message": "Интеграция Crazy Diamond с браузером"
+  },
+  "settingsFollowApp": {
+    "message": "Настройки повторяют приложение Crazy Diamond."
+  },
+  "syncFromPrism": {
+    "message": "Синхронизировать с Crazy Diamond"
+  },
+  "captureHint": {
+    "message": "Передавать подходящие скачивания из браузера в Crazy Diamond."
+  },
+  "showVideoButton": {
+    "message": "Показывать кнопку «Скачать» на видео"
+  },
+  "showVideoButtonHint": {
+    "message": "При наведении на видео появляется плавающая кнопка."
+  },
+  "smallButton": {
+    "message": "Маленькая кнопка"
+  },
+  "smallButtonHint": {
+    "message": "Только круглый значок Crazy Diamond, чтобы меньше закрывать видео."
+  },
+  "bypassKey": {
+    "message": "Клавиша обхода"
+  },
+  "bypassKeyHint": {
+    "message": "Удерживайте эту клавишу при щелчке по ссылке, чтобы файл скачал браузер."
+  },
+  "none": {
+    "message": "Нет"
+  },
+  "captureFileTypes": {
+    "message": "Типы файлов для перехвата"
+  },
+  "captureFileTypesHint": {
+    "message": "Расширения через пробел. Можно шаблоны (например, $value1$).",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureMimeTypes": {
+    "message": "Типы MIME для перехвата"
+  },
+  "captureMimeTypesHint": {
+    "message": "По одному в строке. Записи, оканчивающиеся на $value1$, $value2$ или $value3$, считаются префиксами.",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      },
+      "value2": {
+        "content": "$2"
+      },
+      "value3": {
+        "content": "$3"
+      }
+    }
+  },
+  "minSize": {
+    "message": "Минимальный размер (КБ)"
+  },
+  "minSizeHint": {
+    "message": "Меньшие файлы (если размер известен) остаются в браузере. 0 = без ограничений."
+  },
+  "excludeSites": {
+    "message": "Никогда не перехватывать на этих сайтах"
+  },
+  "excludeSitesHint": {
+    "message": "По одному в строке: $value1$, $value2$ или $value3$.",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      },
+      "value2": {
+        "content": "$2"
+      },
+      "value3": {
+        "content": "$3"
+      }
+    }
+  },
+  "videoSites": {
+    "message": "Сайты, которые разбирает Crazy Diamond (выбор качества)"
+  },
+  "videoSitesHint": {
+    "message": "На этих сайтах кнопка видео запрашивает у приложения доступные форматы."
+  },
+  "resetDefaults": {
+    "message": "Сбросить настройки"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "localOverridesApp": {
+    "message": "Настройки повторяют приложение Crazy Diamond$value1$. Сохранение здесь переопределяет их локально.",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      }
+    }
+  },
+  "usingLocalSettings": {
+    "message": "Используются локальные настройки. «Синхронизировать с Crazy Diamond» вернёт настройки приложения."
+  },
+  "saved": {
+    "message": "Сохранено."
+  },
+  "couldNotSave": {
+    "message": "Не удалось сохранить."
+  },
+  "defaultsRestored": {
+    "message": "Настройки сброшены — нажмите «Сохранить», чтобы их применить."
+  },
+  "askingPrism": {
+    "message": "Запрос к Crazy Diamond…"
+  },
+  "settingsSynced": {
+    "message": "Настройки синхронизированы с Crazy Diamond."
+  },
+  "syncFailed": {
+    "message": "Не удалось связаться с Crazy Diamond: $value1$. Приложение запущено?",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noAnswer": {
+    "message": "нет ответа"
+  },
+  "downloadWithPrism": {
+    "message": "Скачать с Crazy Diamond"
+  },
+  "downloadSelectionWithPrism": {
+    "message": "Скачать ссылки из выделения с Crazy Diamond"
+  },
+  "downloadAllLinksWithPrism": {
+    "message": "Скачать все ссылки с Crazy Diamond"
+  },
+  "downloadAllImagesWithPrism": {
+    "message": "Скачать все изображения с Crazy Diamond"
+  },
+  "downloadAllVideosWithPrism": {
+    "message": "Скачать все видео с Crazy Diamond"
+  },
+  "downloadThisVideo": {
+    "message": "Скачать это видео с Crazy Diamond"
+  },
+  "hidePrismForVideo": {
+    "message": "Скрыть Crazy Diamond для этого видео"
+  },
+  "hidePrismUntilReload": {
+    "message": "Скрыть Crazy Diamond для этого видео до перезагрузки страницы"
+  },
+  "findingQualities": {
+    "message": "Поиск качеств…"
+  },
+  "bestQuality": {
+    "message": "Лучшее качество"
+  },
+  "downloadBeforeList": {
+    "message": "Скачать сейчас, не дожидаясь списка"
+  },
+  "detected": {
+    "message": "Найдено"
+  },
+  "overlayRestarting": {
+    "message": "Расширение Crazy Diamond перезапускается — попробуйте ещё раз через мгновение."
+  },
+  "thisVideo": {
+    "message": "Это видео"
+  },
+  "video": {
+    "message": "Видео"
+  },
+  "audioOnly": {
+    "message": "Только звук"
+  },
+  "audio": {
+    "message": "Звук"
+  },
+  "stream": {
+    "message": "Поток"
+  },
+  "otherStreams": {
+    "message": "Другие потоки на этой странице"
+  },
+  "streamsOnPage": {
+    "message": "Потоки на этой странице"
+  },
+  "noStreams": {
+    "message": "Скачиваемых потоков пока не найдено — запустите воспроизведение и повторите."
+  },
+  "sending": {
+    "message": "Отправка…"
+  },
+  "prismUnavailable": {
+    "message": "Crazy Diamond недоступен"
+  },
+  "failed": {
+    "message": "Сбой"
+  },
+  "couldNotReachPrism": {
+    "message": "Не удалось связаться с Crazy Diamond"
+  },
+  "badgeUnreachable": {
+    "message": "нет связи"
+  },
+  "badgeMissing": {
+    "message": "интеграция с браузером не установлена"
+  },
+  "downloadKept": {
+    "message": "скачивание оставлено в браузере ($value1$)",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      }
+    }
+  },
+  "videoIntegrationMissing": {
+    "message": "Crazy Diamond не подключён к этому браузеру. Откройте Crazy Diamond › «Настройки» › «Браузер» и нажмите «Подключить браузеры»."
+  },
+  "videoPrismNotRunning": {
+    "message": "Crazy Diamond не запущен — показаны потоки, найденные на этой странице."
+  },
+  "videoProbeTimeout": {
+    "message": "Crazy Diamond слишком долго читал эту страницу — показаны потоки, найденные на этой странице."
+  },
+  "videoCookiesFailed": {
+    "message": "Crazy Diamond не смог прочитать Cookies браузера («Настройки» › «Видео и потоки» › «Cookies из браузера») — показаны потоки, найденные на этой странице."
+  },
+  "videoLoginRequired": {
+    "message": "Для этого видео нужен вход: войдите на сайт в этом браузере и повторите."
+  },
+  "videoFormatsFailed": {
+    "message": "Crazy Diamond не смог получить форматы этого видео — показаны потоки, найденные на этой странице (некоторые могут быть только видео или только звуком)."
+  },
+  "videoSiteExcluded": {
+    "message": "Crazy Diamond отключён на этом сайте («Никогда не перехватывать на этих сайтах»)."
+  },
+  "videoNoFormats": {
+    "message": "Crazy Diamond не нашёл на этой странице скачиваемых форматов."
+  },
+  "videoDeclined": {
+    "message": "Crazy Diamond отклонил видео"
+  },
+  "mediaGone": {
+    "message": "медиа пропало (страница сменилась?)"
+  },
+  "clearMedia": {
+    "message": "Очистить"
+  },
+  "clearMediaHint": {
+    "message": "Очистить список. Следующее медиа на странице появится снова."
+  },
+  "quality": {
+    "message": "Качество"
+  },
+  "startsByItselfHint": {
+    "message": "Он запускается сам, когда вы передаёте ему скачивание. Можно запустить и сейчас."
+  },
+  "autoStart": {
+    "message": "Запускать автоматически"
+  },
+  "autoStartOn": {
+    "message": "Открывает Crazy Diamond, когда нужно скачивание"
+  },
+  "autoStartOff": {
+    "message": "Пока он закрыт, скачивания остаются в браузере"
+  },
+  "autoStartLong": {
+    "message": "Запускать Crazy Diamond, если он не работает"
+  },
+  "autoStartHint": {
+    "message": "Когда вы передаёте скачивание, он открывается в трее и забирает его. Выкл.: скачивания остаются в браузере, пока вы не запустите приложение сами."
+  },
+  "appConnection": {
+    "message": "Приложение Crazy Diamond"
+  },
+  "notRunning": {
+    "message": "Не запущено"
+  },
+  "starting": {
+    "message": "Запуск…"
+  }
+}

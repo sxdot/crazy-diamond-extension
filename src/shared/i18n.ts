@@ -10,8 +10,17 @@ export function t(key: Message, substitutions?: string | string[]): string {
   return english[key].message.replace(/\$value(\d+)\$/g, (_, index: string) => values[Number(index) - 1] ?? '');
 }
 
+/** The catalogs `static/_locales` ships; `test/i18n.test.ts` keeps this list in step with that directory. */
+export const supportedLanguages = ['en', 'ja', 'ru'] as const;
+
+/** The `lang` attribute for a browser UI language: its base tag when we ship that catalog, English otherwise. */
+export function documentLanguage(uiLanguage: string): string {
+  const base = uiLanguage.split(/[-_]/)[0]?.toLowerCase() ?? '';
+  return (supportedLanguages as readonly string[]).includes(base) ? base : 'en';
+}
+
 export function setDocumentLanguage(): void {
-  document.documentElement.lang = api.i18n.getUILanguage().split(/[-_]/)[0]?.toLowerCase() === 'ja' ? 'ja' : 'en';
+  document.documentElement.lang = documentLanguage(api.i18n.getUILanguage());
 }
 
 export function localizeDocument(): void {
